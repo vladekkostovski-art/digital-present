@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "title": "Professional Website for €0 | Digital-Present",
+    "description": "Your professional one-page website for €0. Design, hosting, maintenance and Google marketing for €99/month — everything from one partner. Minimum term 12 months."
+  },
+  "nav": {
+    "offer": "Offer",
+    "services": "Services",
+    "portfolio": "Work",
+    "process": "Process",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Get your €0 website",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Toggle theme",
+    "switchLang": "Switch language",
+    "skipToContent": "Skip to content"
+  },
+  "intro": {
+    "skip": "Skip",
+    "lines": {
+      "l1": "Professional one-page website",
+      "l2": "€0",
+      "l3": "Professional design",
+      "l4": "Hosting",
+      "l5": "Maintenance",
+      "l6": "Google marketing",
+      "l7": "€99/month"
+    }
+  },
+  "hero": {
+    "headline1": "Professional one-page website",
+    "headline2": "for €0",
+    "subtitle": "Professional design. Hosting. Maintenance. Google marketing. Everything from one partner — from just €99/month.",
+    "ctaPrimary": "Get your €0 website",
+    "ctaSecondary": "Free consultation",
+    "scroll": "Scroll",
+    "trust1": "No setup costs",
+    "trust2": "Transparent pricing",
+    "trust3": "Made in Germany"
+  },
+  "offer": {
+    "eyebrow": "The offer",
+    "title": "Pricing you understand in one glance.",
+    "intro": "We charge nothing to build your website. You pay only a monthly flat rate covering everything that keeps your website successful — permanently.",
+    "websiteLabel": "Your website",
+    "websitePrice": "€0",
+    "websiteNote": "Concept, design & development",
+    "plus": "+",
+    "monthlyLabel": "Monthly",
+    "monthlyPrice": "€99",
+    "monthlyNote": "Everything included",
+    "equals": "=",
+    "resultLabel": "Your digital presence",
+    "resultNote": "Professional. Continuously managed.",
+    "includedTitle": "Included in the monthly price",
+    "included": {
+      "hosting": {
+        "title": "Hosting",
+        "desc": "Fast servers in Germany, SSL certificate and daily backups."
+      },
+      "maintenance": {
+        "title": "Maintenance & updates",
+        "desc": "Content, copy and images — we keep your website current."
+      },
+      "security": {
+        "title": "Security",
+        "desc": "Continuous security updates and around-the-clock monitoring."
+      },
+      "marketing": {
+        "title": "Google marketing",
+        "desc": "SEO foundations and Google Business Profile for local visibility."
+      }
+    },
+    "term": "Minimum term 12 months. Cancel monthly afterwards. No hidden costs.",
+    "cta": "Send a no-obligation inquiry"
+  },
+  "why": {
+    "eyebrow": "Why Digital-Present",
+    "title": "Quality that needs no explanation.",
+    "subtitle": "We build websites the way German engineers build machines: precise, durable, with no superfluous parts.",
+    "pillars": {
+      "design": {
+        "title": "Design with substance",
+        "desc": "No page builders, no templates. Every website is designed individually for your business."
+      },
+      "speed": {
+        "title": "Online fast",
+        "desc": "From inquiry to launch in days — not weeks."
+      },
+      "care": {
+        "title": "Continuously managed",
+        "desc": "We don't disappear after launch. Your website is maintained, secured and improved."
+      },
+      "visibility": {
+        "title": "Get found",
+        "desc": "Google marketing isn't an extra — it's part of the package. Visibility from day one."
+      }
+    },
+    "counters": {
+      "projects": { "value": "120", "suffix": "+", "label": "Projects delivered" },
+      "years": { "value": "8", "suffix": "", "label": "Years of experience" },
+      "satisfaction": { "value": "98", "suffix": "%", "label": "Happy clients" },
+      "uptime": { "value": "99.9", "suffix": "%", "label": "Uptime" }
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Everything your digital presence needs.",
+    "subtitle": "From first idea to ongoing operation — one partner, one standard.",
+    "groups": {
+      "web": "Web",
+      "marketing": "Marketing",
+      "ai": "AI",
+      "care": "Care"
+    },
+    "items": {
+      "websites": { "title": "Professional websites", "desc": "Tailor-made websites with a clear focus on your goals." },
+      "onepage": { "title": "One-page websites", "desc": "Everything that matters on a single page — fast, clear, converting." },
+      "landing": { "title": "Landing pages", "desc": "Pages that turn visitors into inquiries." },
+      "corporate": { "title": "Corporate websites", "desc": "Multi-page presences for companies with standards." },
+      "seo": { "title": "SEO", "desc": "Technical and content optimization for better rankings." },
+      "googleMarketing": { "title": "Google marketing", "desc": "Campaigns and visibility where your customers search." },
+      "businessProfile": { "title": "Google Business Profile", "desc": "Your local presence on Google — fully optimized." },
+      "hosting": { "title": "Hosting", "desc": "Fast, secure servers located in Germany." },
+      "maintenance": { "title": "Website maintenance", "desc": "Updates, content and tech — in good hands, permanently." },
+      "aiAutomation": { "title": "AI automation", "desc": "Automate recurring workflows intelligently." },
+      "chatbots": { "title": "AI chatbots", "desc": "Assistants that serve your customers around the clock." },
+      "brand": { "title": "Brand identity & logo", "desc": "A brand presence people remember." },
+      "support": { "title": "Technical support", "desc": "Personal contacts instead of ticket queues." }
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Work",
+    "title": "Work that speaks for itself.",
+    "subtitle": "Selected demo projects from industries we know inside out.",
+    "viewLabel": "View project",
+    "projects": {
+      "dental": { "industry": "Dental practice", "name": "Praxis Lichtblick", "desc": "Modern practice website with online booking and treatment overview." },
+      "restaurant": { "industry": "Restaurant", "name": "Trattoria Milano", "desc": "Atmospheric presence with menu, reservations and Google integration." },
+      "craft": { "industry": "Craft business", "name": "Holzwerk Brandner", "desc": "Clear presentation of services and references for more regional inquiries." },
+      "law": { "industry": "Law firm", "name": "Kanzlei Steinberg", "desc": "Trustworthy firm presence with practice areas and discreet contact." },
+      "realestate": { "industry": "Real estate", "name": "Elbblick Immobilien", "desc": "Premium property presentation with exposé requests and valuation tool." },
+      "fitness": { "industry": "Fitness studio", "name": "PULS Studio", "desc": "High-energy member site with class schedule and trial signup." }
+    }
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "Four steps. No detours.",
+    "steps": {
+      "s1": { "title": "Consultation", "desc": "We listen, understand your business and define your website's goal together. Free and non-binding." },
+      "s2": { "title": "Design", "desc": "You receive an individual design draft — aligned with your brand, your customers and your industry." },
+      "s3": { "title": "Launch", "desc": "After your approval, your website goes live: technically clean, fast and optimized for Google." },
+      "s4": { "title": "Care", "desc": "From now on we take care of everything: hosting, maintenance, security and your Google visibility." }
+    }
+  },
+  "marketing": {
+    "eyebrow": "Google marketing",
+    "title": "The most beautiful website is worthless if nobody finds it.",
+    "subtitle": "That's why visibility isn't an add-on here — it's a fixed part of every package.",
+    "features": {
+      "seo": { "title": "Search engine optimization", "desc": "Technical SEO, clean structure and relevant content — the foundation for strong rankings." },
+      "profile": { "title": "Google Business Profile", "desc": "A fully maintained profile with hours, reviews and local discoverability." },
+      "ads": { "title": "Google Ads", "desc": "Optional: paid campaigns with a clear budget and measurable results." }
+    },
+    "stat": "of purchase decisions start with a Google search.",
+    "statValue": "81"
+  },
+  "hosting": {
+    "eyebrow": "Hosting & maintenance",
+    "title": "Your website runs. Always.",
+    "subtitle": "What the €99 per month actually does — every day, in the background.",
+    "features": {
+      "servers": { "title": "Servers in Germany", "desc": "GDPR-compliant hosting on modern infrastructure." },
+      "ssl": { "title": "SSL & security", "desc": "Encryption, firewalls and continuous security updates." },
+      "backups": { "title": "Daily backups", "desc": "Your data is protected — automatically, every day." },
+      "updates": { "title": "Content updates", "desc": "New copy, images or offers? One email is enough." },
+      "monitoring": { "title": "Monitoring", "desc": "We monitor availability and performance around the clock." },
+      "speed": { "title": "Performance", "desc": "Load times that Google and your visitors both love." }
+    }
+  },
+  "ai": {
+    "eyebrow": "AI solutions",
+    "title": "Intelligence that works for you.",
+    "subtitle": "The assistant in the bottom right corner? We build exactly that for your website too — plus automations that give you time back.",
+    "features": {
+      "chatbot": { "title": "AI chatbots", "desc": "Answer customer questions instantly — around the clock, in your voice." },
+      "automation": { "title": "Process automation", "desc": "Appointment requests, forms, follow-ups: handled automatically." },
+      "consulting": { "title": "AI consulting", "desc": "We show you where AI genuinely creates value in your business." }
+    },
+    "hint": "Try it — the assistant in the bottom right is live."
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "What our clients say.",
+    "items": {
+      "t1": { "quote": "Our new practice website was online within a week. Appointment requests have doubled since.", "name": "Dr. Anna Lichtner", "role": "Dentist, Munich" },
+      "t2": { "quote": "Finally a provider that doesn't vanish after launch. Changes are usually done the same day.", "name": "Marco Bertoni", "role": "Restaurateur, Stuttgart" },
+      "t3": { "quote": "€0 for the website sounded too good to be true. It was exactly as transparent as promised.", "name": "Thomas Brandner", "role": "Master carpenter, Rosenheim" },
+      "t4": { "quote": "Professional, fast, reachable. Our Google profile brings us new clients every week.", "name": "Katrin Steinberg", "role": "Attorney, Hamburg" }
+    },
+    "prev": "Previous testimonial",
+    "next": "Next testimonial"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Honest answers to good questions.",
+    "items": {
+      "q1": { "question": "Why does the website really cost €0?", "answer": "Because we think long-term. Instead of charging high one-time setup costs, we spread our work across a fair monthly rate. You get a professional website with no upfront investment — we get a long-term partnership. Both sides win." },
+      "q2": { "question": "What happens after the 12-month minimum term?", "answer": "Your contract simply continues and can be cancelled monthly from then on. There is no automatic price increase and no back payment. Most of our clients stay — voluntarily." },
+      "q3": { "question": "Do I own the website?", "answer": "Your content — copy, images, your logo — belongs to you, of course. Design and technology are provided as part of the ongoing contract. If the contract ends, you receive all of your content in full." },
+      "q4": { "question": "What does the Google marketing include?", "answer": "Foundational SEO for your website, the complete setup and maintenance of your Google Business Profile, and ongoing visibility checks. Paid Google Ads campaigns are available as an optional extra." },
+      "q5": { "question": "How long does it take to build?", "answer": "Your website is typically online within 7 to 14 days after the consultation — depending on how quickly we receive your content and approvals." },
+      "q6": { "question": "Can I have changes made later?", "answer": "Any time. Content updates such as copy, images, opening hours or offers are already included in your monthly rate. A short email is all it takes." }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Secure your website for €0.",
+    "subtitle": "No-obligation inquiry — we'll get back to you within 24 hours.",
+    "steps": {
+      "project": "Project",
+      "details": "Details",
+      "schedule": "Schedule"
+    },
+    "projectTypes": {
+      "onepage": "One-page website",
+      "corporate": "Corporate website",
+      "landing": "Landing page",
+      "other": "Something else"
+    },
+    "projectQuestion": "What would you like to build?",
+    "fields": {
+      "name": "Your name",
+      "email": "Email address",
+      "phone": "Phone (optional)",
+      "company": "Company (optional)",
+      "message": "Your message (optional)",
+      "preferredTime": "When is the best time to reach you?"
+    },
+    "times": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "anytime": "Any time"
+    },
+    "back": "Back",
+    "next": "Next",
+    "submit": "Send inquiry",
+    "sending": "Sending …",
+    "success": {
+      "title": "Inquiry received.",
+      "desc": "Thank you! We'll get back to you within 24 hours — usually much faster."
+    },
+    "error": "That didn't work. Please try again or email us directly at {email}.",
+    "validation": {
+      "nameRequired": "Please enter your name.",
+      "emailInvalid": "Please enter a valid email address.",
+      "projectRequired": "Please choose an option."
+    },
+    "direct": "Or directly:",
+    "privacyNote": "By submitting you agree to our privacy policy."
+  },
+  "chatbot": {
+    "open": "Open chat",
+    "close": "Close chat",
+    "title": "Digital-Present Assistant",
+    "greeting": "Hello 👋\nHow can I help you?",
+    "inputPlaceholder": "Type a message …",
+    "send": "Send",
+    "actions": {
+      "create": "Create a website",
+      "quote": "Get a quote",
+      "consulting": "Consultation",
+      "callback": "Request callback"
+    },
+    "replies": {
+      "create": "Gladly! We build your one-page website for €0 — you only pay €99/month for hosting, maintenance and Google marketing. Shall I take you to the inquiry form?",
+      "quote": "Our offer is deliberately simple: website creation €0, then €99/month for everything else (12-month minimum term). For an individual quote, the quickest way is our short form.",
+      "consulting": "Of course! The initial consultation is free and non-binding. Leave your contact details via the form — we'll respond within 24 hours.",
+      "callback": "No problem — leave your phone number and preferred time in the form and we'll call you back.",
+      "fallback": "Thanks for your message! The fastest way to help you is personally — please use the contact form or pick one of the options below."
+    },
+    "goToForm": "Go to form"
+  },
+  "footer": {
+    "tagline": "Professional websites. Transparently managed. Made in Germany.",
+    "nav": "Navigation",
+    "legal": "Legal",
+    "contact": "Contact",
+    "impressum": "Legal notice",
+    "datenschutz": "Privacy policy",
+    "agb": "Terms",
+    "rights": "All rights reserved."
+  },
+  "legal": {
+    "impressum": {
+      "title": "Legal notice",
+      "body": "Information according to § 5 TMG (German Telemedia Act)\n\nDigital-Present\nMusterstraße 1\n80331 Munich\nGermany\n\nRepresented by: Max Mustermann\n\nContact:\nPhone: +49 89 000 000 00\nEmail: hallo@digital-present.de\n\nVAT ID according to § 27 a UStG: DE000000000\n\nResponsible for content according to § 55 (2) RStV:\nMax Mustermann, address as above.\n\nNote: Please replace this placeholder information with your actual company details before publishing."
+    },
+    "datenschutz": {
+      "title": "Privacy policy",
+      "body": "1. Controller\nDigital-Present, Musterstraße 1, 80331 Munich, hallo@digital-present.de\n\n2. Collection and processing of personal data\nWe process personal data only insofar as necessary to provide this website and our services. When visiting the website, technically necessary data (e.g. IP address, time of access) is processed in server log files by the hosting provider (Art. 6 (1) (f) GDPR).\n\n3. Contact form\nIf you use our contact form, we process the data you provide (name, email, optionally phone and message) exclusively to handle your inquiry (Art. 6 (1) (b) GDPR). Delivery is handled by the service provider Resend.\n\n4. Cookies and tracking\nThis website uses no tracking cookies and no analytics services.\n\n5. Your rights\nYou have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). You also have the right to lodge a complaint with a supervisory authority.\n\nNote: This policy is a template and must be legally reviewed and adapted to actual operations before publishing."
+    },
+    "agb": {
+      "title": "Terms and conditions",
+      "body": "1. Scope\nThese terms apply to all contracts between Digital-Present and its clients regarding the creation and management of websites.\n\n2. Scope of services\nWebsite creation is provided without one-time setup costs. The monthly flat rate of €99 covers hosting, maintenance, updates, security and foundational Google marketing services.\n\n3. Contract term\nThe minimum contract term is 12 months. Afterwards the contract continues indefinitely and can be cancelled with one month's notice.\n\n4. Content and rights\nContent provided by the client remains the client's property. Design and technical implementation are provided for the duration of the contract.\n\n5. Payment terms\nThe monthly rate is due at the beginning of each month.\n\nNote: These terms are a template and must be legally reviewed before use."
+    },
+    "backHome": "Back to homepage"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The requested page does not exist.",
+    "cta": "Go to homepage"
+  }
+}

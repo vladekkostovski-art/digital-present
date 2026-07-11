@@ -1,0 +1,4 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Digital-Present">
+  <path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M96 64 H240 C346 64 432 150 432 256 C432 362 346 448 240 448 H96 V64 Z M176 144 V368 H240 C302 368 352 318 352 256 C352 194 302 144 240 144 H176 Z"/>
+  <circle cx="416" cy="112" r="44" fill="currentColor"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Digital-Present">
+  <defs>
+    <linearGradient id="dp-grad" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="0.6" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="dp-grad-2" x1="352" y1="96" x2="448" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <path fill-rule="evenodd" clip-rule="evenodd" fill="url(#dp-grad)" d="M96 64 H240 C346 64 432 150 432 256 C432 362 346 448 240 448 H96 V64 Z M176 144 V368 H240 C302 368 352 318 352 256 C352 194 302 144 240 144 H176 Z"/>
+  <circle cx="416" cy="112" r="44" fill="url(#dp-grad-2)"/>
+</svg>

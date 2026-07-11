@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "title": "Professionelle Website für 0 € | Digital-Present",
+    "description": "Ihre professionelle One-Page Website für 0 €. Design, Hosting, Pflege und Google Marketing für 99 €/Monat — alles aus einer Hand. Mindestlaufzeit 12 Monate."
+  },
+  "nav": {
+    "offer": "Angebot",
+    "services": "Leistungen",
+    "portfolio": "Referenzen",
+    "process": "Ablauf",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "cta": "Website für 0 € sichern",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "toggleTheme": "Design wechseln",
+    "switchLang": "Sprache wechseln",
+    "skipToContent": "Zum Inhalt springen"
+  },
+  "intro": {
+    "skip": "Überspringen",
+    "lines": {
+      "l1": "Professionelle One-Page Website",
+      "l2": "0 €",
+      "l3": "Professionelles Design",
+      "l4": "Hosting",
+      "l5": "Pflege",
+      "l6": "Google Marketing",
+      "l7": "99 €/Monat"
+    }
+  },
+  "hero": {
+    "headline1": "Professionelle One-Page Website",
+    "headline2": "für 0 €",
+    "subtitle": "Professionelles Design. Hosting. Pflege. Google Marketing. Alles aus einer Hand — bereits ab 99 €/Monat.",
+    "ctaPrimary": "Website für 0 € sichern",
+    "ctaSecondary": "Kostenlose Beratung",
+    "scroll": "Scrollen",
+    "trust1": "Keine Erstellungskosten",
+    "trust2": "Transparente Preise",
+    "trust3": "Made in Germany"
+  },
+  "offer": {
+    "eyebrow": "Das Angebot",
+    "title": "Eine Rechnung, die Sie sofort verstehen.",
+    "intro": "Wir berechnen nichts für die Erstellung Ihrer Website. Sie zahlen ausschließlich eine monatliche Pauschale, die alles abdeckt, was Ihre Website dauerhaft erfolgreich macht.",
+    "websiteLabel": "Ihre Website",
+    "websitePrice": "0 €",
+    "websiteNote": "Konzept, Design & Entwicklung",
+    "plus": "+",
+    "monthlyLabel": "Monatlich",
+    "monthlyPrice": "99 €",
+    "monthlyNote": "Alles inklusive",
+    "equals": "=",
+    "resultLabel": "Ihr digitaler Auftritt",
+    "resultNote": "Professionell. Dauerhaft betreut.",
+    "includedTitle": "Im Monatspreis enthalten",
+    "included": {
+      "hosting": {
+        "title": "Hosting",
+        "desc": "Schnelle Server in Deutschland, SSL-Zertifikat und tägliche Backups."
+      },
+      "maintenance": {
+        "title": "Pflege & Updates",
+        "desc": "Inhalte, Texte und Bilder — wir halten Ihre Website aktuell."
+      },
+      "security": {
+        "title": "Sicherheit",
+        "desc": "Laufende Sicherheits-Updates und Monitoring rund um die Uhr."
+      },
+      "marketing": {
+        "title": "Google Marketing",
+        "desc": "SEO-Grundlagen und Google Business Profil für lokale Sichtbarkeit."
+      }
+    },
+    "term": "Mindestlaufzeit 12 Monate. Danach monatlich kündbar. Keine versteckten Kosten.",
+    "cta": "Jetzt unverbindlich anfragen"
+  },
+  "why": {
+    "eyebrow": "Warum Digital-Present",
+    "title": "Qualität, die man nicht erklären muss.",
+    "subtitle": "Wir bauen Websites wie deutsche Ingenieure Maschinen bauen: präzise, langlebig und ohne überflüssige Teile.",
+    "pillars": {
+      "design": {
+        "title": "Design mit Substanz",
+        "desc": "Kein Baukasten, keine Vorlage. Jede Website wird individuell für Ihr Unternehmen gestaltet."
+      },
+      "speed": {
+        "title": "Schnell online",
+        "desc": "Von der Anfrage bis zum Launch in wenigen Tagen — nicht Wochen."
+      },
+      "care": {
+        "title": "Dauerhaft betreut",
+        "desc": "Wir verschwinden nicht nach dem Launch. Ihre Website wird gepflegt, gesichert und weiterentwickelt."
+      },
+      "visibility": {
+        "title": "Gefunden werden",
+        "desc": "Google Marketing ist kein Extra, sondern Teil des Pakets. Sichtbarkeit ab Tag eins."
+      }
+    },
+    "counters": {
+      "projects": { "value": "120", "suffix": "+", "label": "Projekte umgesetzt" },
+      "years": { "value": "8", "suffix": "", "label": "Jahre Erfahrung" },
+      "satisfaction": { "value": "98", "suffix": "%", "label": "Zufriedene Kunden" },
+      "uptime": { "value": "99.9", "suffix": "%", "label": "Verfügbarkeit" }
+    }
+  },
+  "services": {
+    "eyebrow": "Leistungen",
+    "title": "Alles, was Ihr digitaler Auftritt braucht.",
+    "subtitle": "Von der ersten Idee bis zum laufenden Betrieb — ein Ansprechpartner, ein Standard.",
+    "groups": {
+      "web": "Web",
+      "marketing": "Marketing",
+      "ai": "KI",
+      "care": "Betreuung"
+    },
+    "items": {
+      "websites": { "title": "Professionelle Websites", "desc": "Maßgeschneiderte Websites mit klarem Fokus auf Ihre Ziele." },
+      "onepage": { "title": "One-Page Websites", "desc": "Alles Wichtige auf einer Seite — schnell, klar, konvertierend." },
+      "landing": { "title": "Landing Pages", "desc": "Zielseiten, die aus Besuchern Anfragen machen." },
+      "corporate": { "title": "Corporate Websites", "desc": "Mehrseitige Auftritte für Unternehmen mit Anspruch." },
+      "seo": { "title": "SEO", "desc": "Technische und inhaltliche Optimierung für bessere Rankings." },
+      "googleMarketing": { "title": "Google Marketing", "desc": "Kampagnen und Sichtbarkeit dort, wo Ihre Kunden suchen." },
+      "businessProfile": { "title": "Google Business Profil", "desc": "Ihr lokaler Auftritt bei Google — vollständig optimiert." },
+      "hosting": { "title": "Hosting", "desc": "Schnelle, sichere Server mit Standort Deutschland." },
+      "maintenance": { "title": "Website-Pflege", "desc": "Updates, Inhalte und Technik — dauerhaft in guten Händen." },
+      "aiAutomation": { "title": "KI-Automatisierung", "desc": "Wiederkehrende Abläufe intelligent automatisieren." },
+      "chatbots": { "title": "KI-Chatbots", "desc": "Assistenten, die Ihre Kunden rund um die Uhr betreuen." },
+      "brand": { "title": "Brand Identity & Logo", "desc": "Ein Markenauftritt, der im Gedächtnis bleibt." },
+      "support": { "title": "Technischer Support", "desc": "Persönliche Ansprechpartner statt Ticketwarteschlange." }
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Referenzen",
+    "title": "Arbeiten, die für sich sprechen.",
+    "subtitle": "Ausgewählte Demo-Projekte aus Branchen, die wir besonders gut kennen.",
+    "viewLabel": "Projekt ansehen",
+    "projects": {
+      "dental": { "industry": "Zahnarztpraxis", "name": "Praxis Lichtblick", "desc": "Moderne Praxis-Website mit Online-Terminbuchung und Leistungsübersicht." },
+      "restaurant": { "industry": "Restaurant", "name": "Trattoria Milano", "desc": "Atmosphärischer Auftritt mit Speisekarte, Reservierung und Google-Anbindung." },
+      "craft": { "industry": "Handwerksbetrieb", "name": "Holzwerk Brandner", "desc": "Klare Präsentation von Leistungen und Referenzen für mehr regionale Anfragen." },
+      "law": { "industry": "Rechtsanwaltskanzlei", "name": "Kanzlei Steinberg", "desc": "Seriöser Kanzleiauftritt mit Rechtsgebieten und diskreter Kontaktaufnahme." },
+      "realestate": { "industry": "Immobilien", "name": "Elbblick Immobilien", "desc": "Hochwertige Objektpräsentation mit Exposé-Anfragen und Bewertungstool." },
+      "fitness": { "industry": "Fitnessstudio", "name": "PULS Studio", "desc": "Energiegeladene Mitgliederseite mit Kursplan und Probetraining-Anmeldung." }
+    }
+  },
+  "process": {
+    "eyebrow": "So arbeiten wir",
+    "title": "Vier Schritte. Kein Umweg.",
+    "steps": {
+      "s1": { "title": "Beratung", "desc": "Wir hören zu, verstehen Ihr Geschäft und definieren gemeinsam das Ziel Ihrer Website. Kostenlos und unverbindlich." },
+      "s2": { "title": "Design", "desc": "Sie erhalten einen individuellen Designentwurf — abgestimmt auf Ihre Marke, Ihre Kunden und Ihre Branche." },
+      "s3": { "title": "Launch", "desc": "Nach Ihrer Freigabe geht Ihre Website live: technisch sauber, schnell und für Google optimiert." },
+      "s4": { "title": "Betreuung", "desc": "Ab jetzt kümmern wir uns dauerhaft: Hosting, Pflege, Sicherheit und Ihre Sichtbarkeit bei Google." }
+    }
+  },
+  "marketing": {
+    "eyebrow": "Google Marketing",
+    "title": "Die schönste Website nützt nichts, wenn niemand sie findet.",
+    "subtitle": "Deshalb ist Sichtbarkeit bei uns kein Zusatzprodukt, sondern fester Bestandteil jedes Pakets.",
+    "features": {
+      "seo": { "title": "Suchmaschinenoptimierung", "desc": "Technisches SEO, saubere Struktur und relevante Inhalte — die Grundlage für gute Rankings." },
+      "profile": { "title": "Google Business Profil", "desc": "Vollständig gepflegtes Profil mit Öffnungszeiten, Bewertungen und lokaler Auffindbarkeit." },
+      "ads": { "title": "Google Ads", "desc": "Auf Wunsch: bezahlte Kampagnen mit klarem Budget und messbaren Ergebnissen." }
+    },
+    "stat": "der Kaufentscheidungen beginnen mit einer Google-Suche.",
+    "statValue": "81"
+  },
+  "hosting": {
+    "eyebrow": "Hosting & Pflege",
+    "title": "Ihre Website läuft. Immer.",
+    "subtitle": "Was die 99 € im Monat wirklich leisten — jeden Tag, im Hintergrund.",
+    "features": {
+      "servers": { "title": "Server in Deutschland", "desc": "DSGVO-konformes Hosting mit modernster Infrastruktur." },
+      "ssl": { "title": "SSL & Sicherheit", "desc": "Verschlüsselung, Firewalls und laufende Sicherheits-Updates." },
+      "backups": { "title": "Tägliche Backups", "desc": "Ihre Daten sind gesichert — automatisch, jeden Tag." },
+      "updates": { "title": "Inhalts-Updates", "desc": "Neue Texte, Bilder oder Angebote? Eine E-Mail genügt." },
+      "monitoring": { "title": "Monitoring", "desc": "Wir überwachen Verfügbarkeit und Performance rund um die Uhr." },
+      "speed": { "title": "Performance", "desc": "Ladezeiten, auf die Google und Ihre Besucher gleichermaßen stehen." }
+    }
+  },
+  "ai": {
+    "eyebrow": "KI-Lösungen",
+    "title": "Intelligenz, die für Sie arbeitet.",
+    "subtitle": "Der Assistent unten rechts? Genau so einen bauen wir auch für Ihre Website — plus Automatisierungen, die Ihnen Zeit zurückgeben.",
+    "features": {
+      "chatbot": { "title": "KI-Chatbots", "desc": "Beantworten Kundenfragen sofort — rund um die Uhr, in Ihrem Ton." },
+      "automation": { "title": "Prozess-Automatisierung", "desc": "Terminanfragen, Formulare, Follow-ups: automatisch erledigt." },
+      "consulting": { "title": "KI-Beratung", "desc": "Wir zeigen Ihnen, wo KI in Ihrem Betrieb wirklich Nutzen stiftet." }
+    },
+    "hint": "Probieren Sie es aus — der Assistent unten rechts ist live."
+  },
+  "testimonials": {
+    "eyebrow": "Kundenstimmen",
+    "title": "Was unsere Kunden sagen.",
+    "items": {
+      "t1": { "quote": "Innerhalb einer Woche war unsere neue Praxis-Website online. Die Terminanfragen haben sich seitdem verdoppelt.", "name": "Dr. Anna Lichtner", "role": "Zahnärztin, München" },
+      "t2": { "quote": "Endlich ein Anbieter, der nicht nach dem Launch verschwindet. Änderungen sind meist am selben Tag umgesetzt.", "name": "Marco Bertoni", "role": "Gastronom, Stuttgart" },
+      "t3": { "quote": "0 € für die Website klang zu gut, um wahr zu sein. Es war genau so transparent, wie versprochen.", "name": "Thomas Brandner", "role": "Schreinermeister, Rosenheim" },
+      "t4": { "quote": "Professionell, schnell, erreichbar. Unser Google-Profil bringt uns jede Woche neue Mandanten.", "name": "Katrin Steinberg", "role": "Rechtsanwältin, Hamburg" }
+    },
+    "prev": "Vorherige Stimme",
+    "next": "Nächste Stimme"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Ehrliche Antworten auf gute Fragen.",
+    "items": {
+      "q1": { "question": "Warum kostet die Website wirklich 0 €?", "answer": "Weil wir langfristig denken. Statt einmalig hohe Erstellungskosten zu berechnen, verteilen wir unsere Leistung auf eine faire Monatspauschale. Sie erhalten eine professionelle Website ohne Anfangsinvestition — wir erhalten eine langfristige Partnerschaft. Beide Seiten gewinnen." },
+      "q2": { "question": "Was passiert nach den 12 Monaten Mindestlaufzeit?", "answer": "Ihr Vertrag läuft einfach weiter und ist ab dann monatlich kündbar. Es gibt keine automatische Preiserhöhung und keine Nachzahlung. Die meisten unserer Kunden bleiben — freiwillig." },
+      "q3": { "question": "Gehört mir die Website?", "answer": "Die Inhalte — Texte, Bilder, Ihr Logo — gehören selbstverständlich Ihnen. Design und Technik stellen wir im Rahmen des laufenden Vertrags bereit. Bei Vertragsende erhalten Sie alle Ihre Inhalte vollständig ausgehändigt." },
+      "q4": { "question": "Was ist im Google Marketing enthalten?", "answer": "Die SEO-Grundoptimierung Ihrer Website, die vollständige Einrichtung und Pflege Ihres Google Business Profils sowie laufende Sichtbarkeits-Checks. Bezahlte Google-Ads-Kampagnen bieten wir optional zusätzlich an." },
+      "q5": { "question": "Wie lange dauert die Erstellung?", "answer": "In der Regel ist Ihre Website innerhalb von 7 bis 14 Tagen nach dem Beratungsgespräch online — abhängig davon, wie schnell wir Ihre Inhalte und Freigaben erhalten." },
+      "q6": { "question": "Kann ich später Änderungen an der Website vornehmen lassen?", "answer": "Jederzeit. Inhaltliche Anpassungen wie Texte, Bilder, Öffnungszeiten oder Angebote sind in Ihrer Monatspauschale bereits enthalten. Eine kurze E-Mail genügt." }
+    }
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Sichern Sie sich Ihre Website für 0 €.",
+    "subtitle": "Unverbindlich anfragen — wir melden uns innerhalb von 24 Stunden.",
+    "steps": {
+      "project": "Projekt",
+      "details": "Kontakt",
+      "schedule": "Termin"
+    },
+    "projectTypes": {
+      "onepage": "One-Page Website",
+      "corporate": "Corporate Website",
+      "landing": "Landing Page",
+      "other": "Etwas anderes"
+    },
+    "projectQuestion": "Was möchten Sie umsetzen?",
+    "fields": {
+      "name": "Ihr Name",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefon (optional)",
+      "company": "Unternehmen (optional)",
+      "message": "Ihre Nachricht (optional)",
+      "preferredTime": "Wann erreichen wir Sie am besten?"
+    },
+    "times": {
+      "morning": "Vormittags",
+      "afternoon": "Nachmittags",
+      "evening": "Abends",
+      "anytime": "Jederzeit"
+    },
+    "back": "Zurück",
+    "next": "Weiter",
+    "submit": "Anfrage senden",
+    "sending": "Wird gesendet …",
+    "success": {
+      "title": "Anfrage erhalten.",
+      "desc": "Vielen Dank! Wir melden uns innerhalb von 24 Stunden bei Ihnen — meist deutlich schneller."
+    },
+    "error": "Das hat nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt an {email}.",
+    "validation": {
+      "nameRequired": "Bitte geben Sie Ihren Namen ein.",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "projectRequired": "Bitte wählen Sie eine Option."
+    },
+    "direct": "Oder direkt:",
+    "privacyNote": "Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu."
+  },
+  "chatbot": {
+    "open": "Chat öffnen",
+    "close": "Chat schließen",
+    "title": "Digital-Present Assistent",
+    "greeting": "Hallo 👋\nWie kann ich Ihnen helfen?",
+    "inputPlaceholder": "Nachricht schreiben …",
+    "send": "Senden",
+    "actions": {
+      "create": "Website erstellen",
+      "quote": "Angebot erhalten",
+      "consulting": "Beratung",
+      "callback": "Rückruf"
+    },
+    "replies": {
+      "create": "Sehr gern! Ihre One-Page Website erstellen wir für 0 € — Sie zahlen nur 99 €/Monat für Hosting, Pflege und Google Marketing. Soll ich Sie zum Anfrageformular bringen?",
+      "quote": "Unser Angebot ist bewusst einfach: Website-Erstellung 0 €, danach 99 €/Monat für alles Weitere (Mindestlaufzeit 12 Monate). Für ein individuelles Angebot füllen Sie am besten kurz unser Formular aus.",
+      "consulting": "Gern! Die Erstberatung ist kostenlos und unverbindlich. Hinterlassen Sie uns Ihre Kontaktdaten über das Formular — wir melden uns innerhalb von 24 Stunden.",
+      "callback": "Kein Problem — nennen Sie uns im Formular kurz Ihre Telefonnummer und Ihre Wunschzeit, dann rufen wir Sie zurück.",
+      "fallback": "Danke für Ihre Nachricht! Am schnellsten helfen wir Ihnen persönlich weiter — nutzen Sie gern das Kontaktformular oder wählen Sie eine der Optionen unten."
+    },
+    "goToForm": "Zum Formular"
+  },
+  "footer": {
+    "tagline": "Professionelle Websites. Transparent betreut. Made in Germany.",
+    "nav": "Navigation",
+    "legal": "Rechtliches",
+    "contact": "Kontakt",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "agb": "AGB",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "legal": {
+    "impressum": {
+      "title": "Impressum",
+      "body": "Angaben gemäß § 5 TMG\n\nDigital-Present\nMusterstraße 1\n80331 München\nDeutschland\n\nVertreten durch: Max Mustermann\n\nKontakt:\nTelefon: +49 89 000 000 00\nE-Mail: hallo@digital-present.de\n\nUmsatzsteuer-ID gemäß § 27 a UStG: DE000000000\n\nVerantwortlich für den Inhalt nach § 55 Abs. 2 RStV:\nMax Mustermann, Anschrift wie oben.\n\nHinweis: Bitte ersetzen Sie diese Platzhalterangaben vor Veröffentlichung durch Ihre tatsächlichen Unternehmensdaten."
+    },
+    "datenschutz": {
+      "title": "Datenschutzerklärung",
+      "body": "1. Verantwortlicher\nDigital-Present, Musterstraße 1, 80331 München, hallo@digital-present.de\n\n2. Erhebung und Verarbeitung personenbezogener Daten\nWir verarbeiten personenbezogene Daten nur, soweit dies zur Bereitstellung dieser Website und unserer Leistungen erforderlich ist. Beim Besuch der Website werden durch den Hosting-Anbieter technisch notwendige Daten (z. B. IP-Adresse, Zeitpunkt des Zugriffs) in Server-Logfiles verarbeitet (Art. 6 Abs. 1 lit. f DSGVO).\n\n3. Kontaktformular\nWenn Sie unser Kontaktformular nutzen, verarbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail, ggf. Telefon und Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Der Versand erfolgt über den Dienstleister Resend.\n\n4. Cookies und Tracking\nDiese Website verwendet keine Tracking-Cookies und keine Analyse-Dienste.\n\n5. Ihre Rechte\nSie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch (Art. 15–21 DSGVO). Zudem besteht ein Beschwerderecht bei einer Aufsichtsbehörde.\n\nHinweis: Diese Erklärung ist eine Vorlage und muss vor Veröffentlichung rechtlich geprüft und an den tatsächlichen Betrieb angepasst werden."
+    },
+    "agb": {
+      "title": "Allgemeine Geschäftsbedingungen",
+      "body": "1. Geltungsbereich\nDiese AGB gelten für alle Verträge zwischen Digital-Present und ihren Kunden über die Erstellung und Betreuung von Websites.\n\n2. Leistungsumfang\nDie Erstellung der Website erfolgt ohne einmalige Erstellungskosten. Die monatliche Pauschale von 99 € umfasst Hosting, Pflege, Updates, Sicherheit und Google-Marketing-Grundleistungen.\n\n3. Vertragslaufzeit\nDie Mindestvertragslaufzeit beträgt 12 Monate. Danach verlängert sich der Vertrag auf unbestimmte Zeit und ist mit einer Frist von einem Monat kündbar.\n\n4. Inhalte und Rechte\nVom Kunden bereitgestellte Inhalte verbleiben in dessen Eigentum. Design und technische Umsetzung werden für die Vertragslaufzeit bereitgestellt.\n\n5. Zahlungsbedingungen\nDie Monatspauschale ist jeweils zum Monatsbeginn fällig.\n\nHinweis: Diese AGB sind eine Vorlage und müssen vor Verwendung rechtlich geprüft werden."
+    },
+    "backHome": "Zurück zur Startseite"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "desc": "Die angeforderte Seite existiert nicht.",
+    "cta": "Zur Startseite"
+  }
+}

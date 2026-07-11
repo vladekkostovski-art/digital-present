@@ -1,0 +1,361 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================
+   Digital-Present — Design Tokens
+   Direction: "Stille Präzision" — dark-first, light as material
+   ============================================================ */
+
+:root {
+  /* Light mode */
+  --bg: #fafafc;
+  --bg-elevated: #ffffff;
+  --surface-glass: rgba(255, 255, 255, 0.65);
+  --border-glass: rgba(10, 10, 15, 0.08);
+  --border-glass-strong: rgba(10, 10, 15, 0.14);
+  --text: #0a0a0f;
+  --text-muted: #52525b;
+  --text-faint: #a1a1aa;
+
+  --primary: #2563eb;
+  --primary-bright: #3b82f6;
+  --secondary: #7c3aed;
+  --accent: #db2777;
+
+  --glow-primary: rgba(37, 99, 235, 0.18);
+  --glow-secondary: rgba(124, 58, 237, 0.14);
+
+  --radius: 1.5rem;
+  --radius-sm: 0.875rem;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 200ms;
+  --dur-base: 400ms;
+  --dur-slow: 700ms;
+  --dur-cinematic: 1200ms;
+}
+
+.dark {
+  --bg: #050508;
+  --bg-elevated: #0b0b12;
+  --surface-glass: rgba(255, 255, 255, 0.04);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glass-strong: rgba(255, 255, 255, 0.16);
+  --text: #f4f4f5;
+  --text-muted: #9ca3af;
+  --text-faint: #52525b;
+
+  --primary: #3b82f6;
+  --primary-bright: #60a5fa;
+  --secondary: #8b5cf6;
+  --accent: #ec4899;
+
+  --glow-primary: rgba(59, 130, 246, 0.22);
+  --glow-secondary: rgba(139, 92, 246, 0.18);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-surface-glass: var(--surface-glass);
+  --color-border-glass: var(--border-glass);
+  --color-border-glass-strong: var(--border-glass-strong);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-faint: var(--text-faint);
+  --color-primary: var(--primary);
+  --color-primary-bright: var(--primary-bright);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --radius-glass: var(--radius);
+  --radius-glass-sm: var(--radius-sm);
+
+  --ease-premium: var(--ease-out-expo);
+
+  --animate-spin-slow: spin 25s linear infinite;
+  --animate-float: float 9s ease-in-out infinite;
+  --animate-pulse-soft: pulse-soft 5s ease-in-out infinite;
+  --animate-accordion-down: accordion-down 400ms var(--ease-out-expo);
+  --animate-accordion-up: accordion-up 400ms var(--ease-out-expo);
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(3deg);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+
+* {
+  border-color: var(--border-glass);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition:
+    background-color 500ms var(--ease-out-expo),
+    color 500ms var(--ease-out-expo);
+}
+
+::selection {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Visible, branded focus for keyboard users */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ============================================================
+   Glass recipe — the single material of the site
+   ============================================================ */
+
+.glass {
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: var(--radius);
+  position: relative;
+}
+
+.glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.12),
+    transparent 40%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.glass-hover {
+  transition:
+    transform var(--dur-base) var(--ease-out-expo),
+    border-color var(--dur-base) var(--ease-out-expo),
+    box-shadow var(--dur-base) var(--ease-out-expo);
+}
+
+.glass-hover:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-glass-strong);
+  box-shadow:
+    0 24px 48px -16px rgba(0, 0, 0, 0.35),
+    0 0 48px -8px var(--glow-primary);
+}
+
+/* ============================================================
+   Typography helpers
+   ============================================================ */
+
+.display {
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.gradient-text {
+  background: linear-gradient(
+    100deg,
+    var(--primary-bright) 0%,
+    var(--secondary) 55%,
+    var(--accent) 110%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ============================================================
+   Section rhythm
+   ============================================================ */
+
+.section {
+  padding-block: clamp(6rem, 12vw, 12.5rem);
+  position: relative;
+}
+
+.container-site {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* ============================================================
+   Ambient light — soft gradient auras behind sections
+   ============================================================ */
+
+.aura {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(120px);
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.aura-primary {
+  background: radial-gradient(circle, var(--glow-primary), transparent 70%);
+}
+
+.aura-secondary {
+  background: radial-gradient(circle, var(--glow-secondary), transparent 70%);
+}
+
+/* ============================================================
+   Custom glass cursor (pointer devices only; native cursor stays)
+   ============================================================ */
+
+.glass-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-glass-strong);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition:
+    width 300ms var(--ease-out-expo),
+    height 300ms var(--ease-out-expo),
+    opacity 300ms var(--ease-out-expo);
+  will-change: transform;
+}
+
+.glass-cursor.is-hovering {
+  width: 64px;
+  height: 64px;
+  background: rgba(59, 130, 246, 0.08);
+}
+
+@media (hover: none), (pointer: coarse) {
+  .glass-cursor {
+    display: none;
+  }
+}
+
+/* ============================================================
+   Ripple
+   ============================================================ */
+
+.ripple-ink {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.28);
+  transform: scale(0);
+  animation: ripple 650ms var(--ease-out-expo) forwards;
+  pointer-events: none;
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+
+/* ============================================================
+   Reduced motion — hard global guard
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .glass-cursor {
+    display: none;
+  }
+}
